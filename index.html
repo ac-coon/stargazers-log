@@ -3,9 +3,17 @@
   <head>
     <meta charset="utf-8">
     <title>Stargazers log</title>
+    <link rel="stylesheet" href="style.css">
   </head>
   <body>
-    <h1>Stargazers log</h1>
-    <p>A log of the repositories I've starred.</p>
+    <!-- The main landmark makes the page's primary content easy to find. -->
+    <main>
+      <h1>Stargazers log</h1>
+      <p>A log of the repositories I've starred.</p>
+      <!-- This live status announces loading and fetch results to assistive technology. -->
+      <p id="status" role="status" aria-live="polite">Loading starred repositories...</p>
+      <ul id="starred"></ul>
+    </main>
+    <script src="script.js"></script>
   </body>
 </html>
